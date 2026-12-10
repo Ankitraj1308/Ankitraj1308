@@ -1,95 +1,90 @@
-# Hi, I'm Ankit Raj 👋
+<div align="center">
 
-### Aspiring AI/ML Engineer | Machine Learning Enthusiast
+# ANKIT RAJ
 
-I'm a Computer Science undergraduate passionate about **Artificial Intelligence, Machine Learning, and building practical data-driven solutions**.
+### AI / ML ENGINEER · MACHINE LEARNING · PYTHON
 
-I enjoy exploring how data and algorithms can solve real-world problems. Currently, I'm focused on strengthening my Machine Learning fundamentals and developing hands-on projects.
+**Building practical machine learning solutions from data.**
 
----
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ankit-raj-15a053360)
+[![GitHub](https://img.shields.io/badge/GitHub-Ankitraj1308-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Ankitraj1308)
+[![Email](https://img.shields.io/badge/Email-Get%20in%20touch-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:ankitraj13nov@gmail.com)
 
-## 👨‍💻 About Me
-
-- 🎓 B.Tech Computer Science student at SOA ITER, Bhubaneswar.
-- 🤖 Interested in Artificial Intelligence and Machine Learning.
-- 🌱 Currently focusing on Machine Learning.
-- 🔭 Building practical projects to apply my knowledge.
-- 🎯 Aspiring to become an AI/ML Engineer.
+</div>
 
 ---
 
-## 🛠️ Tech Stack
+## PROFILE
 
-**Programming Languages**
+I'm a Computer Science undergraduate at **SOA ITER, Bhubaneswar**, focused on **Machine Learning** and the foundations of Artificial Intelligence.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+I enjoy working with data, understanding how machine learning algorithms work, and turning concepts into practical projects. My current goal is to deepen my ML knowledge and build a strong portfolio of useful, well-documented projects.
 
-**Machine Learning & Data Science**
+## FOCUS AREAS
 
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=matplotlib&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+| Area | Current focus |
+|:--|:--|
+| **Machine Learning** | Learning and implementing core ML concepts |
+| **Data Analysis** | Exploring, cleaning and understanding datasets |
+| **Python** | Building projects and strengthening problem-solving skills |
 
-**Web Technologies**
+## TECHNICAL SKILLS
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+**Languages**
 
-**Tools & Platforms**
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+**Machine Learning & Data**
 
----
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=matplotlib&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 
-## 🚀 Featured Project
+**Web & Tools**
 
-### 🏠 [House Price Prediction](https://github.com/Ankitraj1308/House-Price-Prediction)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS%20Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 
-A Machine Learning project focused on predicting house prices using data analysis and regression techniques.
+## FEATURED PROJECT
 
-- **Domain:** Machine Learning
+### House Price Prediction
+
+A machine learning project that explores house-price prediction using data analysis and regression techniques.
+
+- **Focus:** Regression and predictive modelling
 - **Language:** Python
-- **Libraries:** NumPy, Pandas, Matplotlib, Scikit-learn
+- **Libraries:** NumPy, Pandas, Matplotlib and Scikit-learn
+
+[**Explore the project →**](https://github.com/Ankitraj1308/House-Price-Prediction)
 
 ---
 
-## 📊 GitHub Statistics
+## GITHUB
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Ankitraj1308&show_icons=true&theme=github_dark&hide_border=true" alt="Ankit's GitHub statistics" />
-</p>
+Explore my repositories to see what I'm building and learning:
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ankitraj1308&layout=compact&theme=github_dark&hide_border=true" alt="Most used languages" />
-</p>
+[![Repositories](https://img.shields.io/badge/Explore-My%20Repositories-24292e?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ankitraj1308?tab=repositories)
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Ankitraj1308&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" />
-</p>
+*GitHub's native contribution calendar is displayed on my profile below the repository section.*
 
 ---
 
-## 📈 Contribution Activity
+## LET'S CONNECT
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ankitraj1308&theme=github-compact&hide_border=true" alt="GitHub contribution activity graph" />
-</p>
+I'm always open to connecting with people interested in Machine Learning, AI and software development.
 
----
+- **LinkedIn:** [linkedin.com/in/ankit-raj-15a053360](https://www.linkedin.com/in/ankit-raj-15a053360)
+- **Email:** [ankitraj13nov@gmail.com](mailto:ankitraj13nov@gmail.com)
+- **GitHub:** [github.com/Ankitraj1308](https://github.com/Ankitraj1308)
 
-## 🤝 Connect With Me
+<div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ankit-raj-15a053360)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ankitraj1308)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ankitraj13nov@gmail.com)
+**Learning with purpose. Building with consistency.**
 
----
-
-<p align="center">
-  <i>Learning continuously, building consistently, and improving every day.</i>
-</p>
+</div>
