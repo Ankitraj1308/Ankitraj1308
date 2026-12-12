@@ -1,90 +1,55 @@
 <div align="center">
 
-# ANKIT RAJ
+<img src="animated-header.gif" width="100%" alt="Animated Ankit Raj AI and Machine Learning header" />
 
-### AI / ML ENGINEER · MACHINE LEARNING · PYTHON
+### AI/ML Engineer in Progress | B.Tech CSE
 
-**Building practical machine learning solutions from data.**
+Building practical projects, learning the fundamentals, and turning ideas into working solutions.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ankit-raj-15a053360)
-[![GitHub](https://img.shields.io/badge/GitHub-Ankitraj1308-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Ankitraj1308)
-[![Email](https://img.shields.io/badge/Email-Get%20in%20touch-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:ankitraj13nov@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/ankit-raj-15a053360)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/Ankitraj1308)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ankitraj13nov@gmail.com)
 
 </div>
 
 ---
 
-## PROFILE
+## About Me
 
-I'm a Computer Science undergraduate at **SOA ITER, Bhubaneswar**, focused on **Machine Learning** and the foundations of Artificial Intelligence.
+- 🎓 B.Tech Computer Science and Engineering student at SOA ITER, Bhubaneswar.
+- 🤖 Interested in Machine Learning, AI, and building useful software.
+- 🌱 Currently strengthening my foundations in Python, ML, and problem solving./Users/ankitraj/Downloads/animated-header.gif
+- 🛠️ I enjoy learning by building and improving projects.
 
-I enjoy working with data, understanding how machine learning algorithms work, and turning concepts into practical projects. My current goal is to deepen my ML knowledge and build a strong portfolio of useful, well-documented projects.
+## Tech Stack
 
-## FOCUS AREAS
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,js,html,css,git,github,vscode" alt="Python, Java, JavaScript, HTML, CSS, Git, GitHub and VS Code" />
+</p>
 
-| Area | Current focus |
-|:--|:--|
-| **Machine Learning** | Learning and implementing core ML concepts |
-| **Data Analysis** | Exploring, cleaning and understanding datasets |
-| **Python** | Building projects and strengthening problem-solving skills |
+<p align="center">
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas" />
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square" />
+  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
+</p>
 
-## TECHNICAL SKILLS
+## Featured Project
 
-**Languages**
+### 🏠 House Price Prediction
+A machine learning project that explores housing data and predicts house prices.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+[![View Repository](https://img.shields.io/badge/View%20Project-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/Ankitraj1308/House-Price-Prediction)
 
-**Machine Learning & Data**
-
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=matplotlib&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-
-**Web & Tools**
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS%20Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-
-## FEATURED PROJECT
-
-### House Price Prediction
-
-A machine learning project that explores house-price prediction using data analysis and regression techniques.
-
-- **Focus:** Regression and predictive modelling
-- **Language:** Python
-- **Libraries:** NumPy, Pandas, Matplotlib and Scikit-learn
-
-[**Explore the project →**](https://github.com/Ankitraj1308/House-Price-Prediction)
-
----
-
-## GITHUB
-
-Explore my repositories to see what I'm building and learning:
-
-[![Repositories](https://img.shields.io/badge/Explore-My%20Repositories-24292e?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ankitraj1308?tab=repositories)
-
-*GitHub's native contribution calendar is displayed on my profile below the repository section.*
-
----
-
-## LET'S CONNECT
-
-I'm always open to connecting with people interested in Machine Learning, AI and software development.
-
-- **LinkedIn:** [linkedin.com/in/ankit-raj-15a053360](https://www.linkedin.com/in/ankit-raj-15a053360)
-- **Email:** [ankitraj13nov@gmail.com](mailto:ankitraj13nov@gmail.com)
-- **GitHub:** [github.com/Ankitraj1308](https://github.com/Ankitraj1308)
+## GitHub Statistics
 
 <div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Ankitraj1308&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ankitraj1308&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+</div>
 
-**Learning with purpose. Building with consistency.**
+---
 
+<div align="center">
+  <i>Always learning. Always building.</i>
 </div>
