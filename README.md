@@ -50,6 +50,15 @@ A machine learning project that explores housing data and predicts house prices.
 
 ---
 
+<hr/>
+
 <div align="center">
-  <i>Always learning. Always building.</i>
+  <br/>
+  <h3>
+    <em>Always learning. Always building.</em>
+  </h3>
+  <p>
+    <sub>✦ Turning curiosity into capability ✦</sub>
+  </p>
+  <br/>
 </div>
