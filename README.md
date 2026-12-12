@@ -18,7 +18,7 @@ Building practical projects, learning the fundamentals, and turning ideas into w
 
 - 🎓 B.Tech Computer Science and Engineering student at SOA ITER, Bhubaneswar.
 - 🤖 Interested in Machine Learning, AI, and building useful software.
-- 🌱 Currently strengthening my foundations in Python, ML, and problem solving./Users/ankitraj/Downloads/animated-header.gif
+- 🌱 Currently strengthening my foundations in Python, ML, and problem solving.
 - 🛠️ I enjoy learning by building and improving projects.
 
 ## Tech Stack
